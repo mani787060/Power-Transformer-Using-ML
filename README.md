@@ -273,7 +273,3 @@ Power transformation is a useful feature engineering technique for handling skew
 The main takeaway is that preprocessing should be guided by data analysis and model evaluation rather than applied blindly. Choosing the right transformation and following a leakage-free workflow are essential parts of building reliable machine learning models.
 
 ---
-
-**Author:** [Mani Ratan](https://github.com/mani787060)
-
-**GitHub Repository:** [Power-Transformer-Using-ML](https://github.com/mani787060/Power-Transformer-Using-ML)
