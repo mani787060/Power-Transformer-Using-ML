@@ -271,5 +271,3 @@ Through this project, you can understand:
 Power transformation is a useful feature engineering technique for handling skewed numerical data. This project demonstrates how Box-Cox and Yeo-Johnson transformations can reshape feature distributions and how their impact can be evaluated using Linear Regression.
 
 The main takeaway is that preprocessing should be guided by data analysis and model evaluation rather than applied blindly. Choosing the right transformation and following a leakage-free workflow are essential parts of building reliable machine learning models.
-
----
